@@ -1,0 +1,16 @@
+# Runtime
+Flask>=3.0,<4
+gunicorn>=22,<24
+python-dotenv>=1.0,<2
+openai>=1.40,<3
+
+# Document parsing
+PyMuPDF>=1.24,<2
+python-docx>=1.1,<2
+
+# Embeddings, reranking, and vector stores
+numpy>=1.26,<3
+torch>=2.2,<3
+sentence-transformers>=3.0,<6
+chromadb>=0.5,<2
+faiss-cpu>=1.8,<2

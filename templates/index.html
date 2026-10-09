@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Graduate Interview RAG</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><p class="eyebrow">ENGINEERING-ORIENTED CHINESE DOCUMENT QA</p><h1>Graduate Interview RAG</h1></div>
+      <span id="health" class="badge">检查服务…</span>
+    </header>
+    <section class="panel upload-panel">
+      <div><h2>知识库文档</h2><p>支持 PDF、TXT、DOCX，最大 20 MB</p></div>
+      <div class="upload-row">
+        <input id="file" type="file" accept=".pdf,.txt,.docx">
+        <button id="upload">上传并建立索引</button>
+      </div>
+      <div id="upload-status" class="status-line">尚未上传文档</div>
+    </section>
+    <section class="panel chat-panel">
+      <div id="messages" class="messages">
+        <article class="message assistant">上传文档后即可提问。回答会附带可展开的原文来源。</article>
+      </div>
+      <form id="chat-form" class="composer">
+        <textarea id="question" rows="2" placeholder="输入关于文档的问题…" required></textarea>
+        <button id="send" type="submit" disabled>发送</button>
+      </form>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
